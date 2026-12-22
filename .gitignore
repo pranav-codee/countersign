@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+static/ledger-export/build/
+
+# Forge CLI local state (tunnel and deploy artefacts)
+/.forge/
+
+# Secrets and local environment
+.env
+.env.*
+*.pem
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editors and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# local tooling
+.mcp.json

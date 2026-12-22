@@ -1,0 +1,7 @@
+node_modules
+package-lock.json
+coverage
+static/ledger-export/build
+.forge
+*.md
+.mcp.json
